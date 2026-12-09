@@ -194,6 +194,7 @@
     "2026-12-09 15:45 Bruxelles: passage de 15h45 sans donnees (Yahoo injoignable, proxy 403 CONNECT). Aucune position ouverte a verifier, aucun scan, aucun trade. Rien simule. Capital 5000 EUR.",
     "2026-12-09 19:45 Bruxelles: passage intermediaire, pas le passage de 15h45. Yahoo toujours injoignable (proxy 403 CONNECT). Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR.",
     "2026-12-09 20:45 Bruxelles: passage intermediaire, pas le passage de 15h45. Yahoo toujours injoignable (code 000/proxy). Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR.",
-    "2026-12-09 21:45 Bruxelles: passage intermediaire, pas le passage de 15h45. Yahoo toujours injoignable (proxy 403 CONNECT). Aucune position ouverte a verifier ni a cloturer, aucun trade. Rien simule. Capital 5000 EUR."
+    "2026-12-09 21:45 Bruxelles: passage intermediaire, pas le passage de 15h45. Yahoo toujours injoignable (proxy 403 CONNECT). Aucune position ouverte a verifier ni a cloturer, aucun trade. Rien simule. Capital 5000 EUR.",
+    "2026-12-09 22:05 Bruxelles: fin de seance. Bourse US ouverte aujourd'hui (mercredi) mais aucune donnee obtenue de la journee (Yahoo injoignable, proxy 403 CONNECT). Aucune position ouverte, aucun trade, rien a cloturer. R = 0, P&L = 0. Capital 5000 EUR (0,00 % depuis 5000). 0 trade cloture au total : pas de bilan."
   ]
 }
