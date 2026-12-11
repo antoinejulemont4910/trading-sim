@@ -207,6 +207,7 @@
     "2026-12-11 15:46 Bruxelles: passage de 15h45 sans donnees (Yahoo injoignable, proxy 403 CONNECT). Aucune position ouverte a verifier, aucun scan, aucun trade. Rien simule. Capital 5000 EUR.",
     "2026-12-11 16:46 Bruxelles: passage hors 15h45. Aucune position ouverte, rien a verifier, aucun nouveau trade (reserve au passage de 15h45). Capital 5000 EUR.",
     "2026-12-11 17:46 Bruxelles: passage intermediaire. Aucune position ouverte, pas de passage de 15h45 (pas de nouveau trade). Rien a verifier, rien simule. Capital 5000 EUR.",
-    "2026-12-11 18:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR."
+    "2026-12-11 18:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR.",
+    "2026-12-11 19:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR."
   ]
 }
