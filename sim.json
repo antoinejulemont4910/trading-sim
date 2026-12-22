@@ -249,6 +249,7 @@
     "2026-12-21 21:46 Bruxelles: passage intermediaire. Aucune position ouverte, rien a verifier, pas de nouveau trade (reserve au passage de 15h45). Donnees Yahoo bloquees depuis le debut (non retestees). Capital 5000 EUR.",
     "2026-12-21 22:05 Bruxelles: fin de seance. Bourse US ouverte aujourd'hui mais aucune donnee de prix (Yahoo bloque, proxy 403 retest a 22h05). Aucun trade ouvert de la journee, aucune position a cloturer. Capital 5000 EUR (0,0 % vs depart). 0 trade cloture au total : pas de bilan (<10), aucune conclusion (<30). Rien simule.",
     "2026-12-22 15:46 Bruxelles: passage de 15h45 sans donnees (Yahoo bloque, proxy 403 CONNECT). Aucune position ouverte a verifier, aucun scan, aucun trade. Rien simule. Capital 5000 EUR.",
-    "2026-12-22 16:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR."
+    "2026-12-22 16:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR.",
+    "2026-12-22 17:46 Bruxelles: passage sans position ouverte, pas de passage de 15h45 : aucun trade. Capital 5000 EUR."
   ]
 }
