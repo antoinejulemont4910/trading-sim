@@ -259,6 +259,7 @@
     "2026-12-23 16:46 Bruxelles: passage hors 15h45. Aucune position ouverte a verifier, pas de nouveau trade (reserve au passage de 15h45). Capital 5000 EUR.",
     "2026-12-23 17:46 Bruxelles: passage sans position ouverte, pas le passage de 15h45 : rien a verifier, aucun trade. Capital 5000 EUR.",
     "2026-12-23 18:46 Bruxelles: aucune position ouverte, pas de passage 15h45, aucun trade.",
-    "2026-12-23 19:46 Bruxelles: aucune position ouverte a verifier, pas de passage de 15h45 : aucun scan, aucun trade. Capital 5000 EUR."
+    "2026-12-23 19:46 Bruxelles: aucune position ouverte a verifier, pas de passage de 15h45 : aucun scan, aucun trade. Capital 5000 EUR.",
+    "2026-12-23 21:46 Bruxelles: passage de fin de seance. Aucune position ouverte, rien a verifier ni a cloturer, pas de passage de 15h45 (aucun nouveau trade). Capital 5000 EUR (0,0 % vs depart)."
   ]
 }
