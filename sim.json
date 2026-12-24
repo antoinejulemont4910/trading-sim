@@ -261,6 +261,7 @@
     "2026-12-23 18:46 Bruxelles: aucune position ouverte, pas de passage 15h45, aucun trade.",
     "2026-12-23 19:46 Bruxelles: aucune position ouverte a verifier, pas de passage de 15h45 : aucun scan, aucun trade. Capital 5000 EUR.",
     "2026-12-23 21:46 Bruxelles: passage de fin de seance. Aucune position ouverte, rien a verifier ni a cloturer, pas de passage de 15h45 (aucun nouveau trade). Capital 5000 EUR (0,0 % vs depart).",
-    "2026-12-23 22:05 Bruxelles: fin de seance (bourse US ouverte aujourd'hui). Aucune position ouverte, rien a cloturer. Aucun trade du jour (donnees bloquees au passage de 15h46, rien simule). Capital 5000 EUR (0,0 % vs depart). 0 trade cloture au total : pas de bilan, aucune conclusion possible."
+    "2026-12-23 22:05 Bruxelles: fin de seance (bourse US ouverte aujourd'hui). Aucune position ouverte, rien a cloturer. Aucun trade du jour (donnees bloquees au passage de 15h46, rien simule). Capital 5000 EUR (0,0 % vs depart). 0 trade cloture au total : pas de bilan, aucune conclusion possible.",
+    "2026-12-24 15:46 Bruxelles: passage de 15h45 sans donnees (Yahoo injoignable, proxy 403 CONNECT). Aucune position ouverte a verifier, aucun scan, aucun trade. Rien simule. Capital 5000 EUR. Note : 24/12 = seance raccourcie NYSE (fermeture 19h00 Bruxelles)."
   ]
 }
