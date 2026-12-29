@@ -274,6 +274,7 @@
     "2026-12-28 22:05 Bruxelles: fin de seance. Aucune position ouverte, aucun trade du jour (donnees de marche inaccessibles toute la journee, rien simule). Rien a cloturer. Capital 5000 EUR (0,0 % vs depart). 0 trade cloture au total : pas de bilan (<10 trades), aucune conclusion (<30).",
     "2026-12-29 15:46 Bruxelles: passage de 15h45 sans donnees (Yahoo proxy 403, hote non autorise). Aucune position ouverte, aucun scan, aucun trade. Rien simule. Capital 5000 EUR.",
     "2026-12-29 18:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR.",
-    "2026-12-29 19:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR."
+    "2026-12-29 19:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR.",
+    "2026-12-29 20:46 Bruxelles: passage intermediaire, pas le passage de 15h45. Aucune position ouverte a verifier, aucun trade. Rien simule. Capital 5000 EUR."
   ]
 }
